@@ -6,6 +6,7 @@ on:
     paths:
       - .nojekyll
       - assets/**
+      - help.html
       - index.html
       - script.js
       - styles.css

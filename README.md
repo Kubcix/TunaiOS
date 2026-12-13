@@ -9,6 +9,9 @@ The TunaiOS website is published with GitHub Pages from the `main` branch at
 https://kubcix.github.io/TunaiOS/ after GitHub Pages is enabled in the
 repository settings with **GitHub Actions** as the build source.
 
+The standalone Help Center is available at
+https://kubcix.github.io/TunaiOS/help.html.
+
 ## System requirements
 
 | Component | Minimum | Recommended |

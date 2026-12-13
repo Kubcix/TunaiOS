@@ -4,26 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080d16">
-    <meta name="description" content="Meet TunaiOS: a Debian-based desktop by Kubcix, powered by KDE Plasma 6.7.4 and Linux kernel 7.4.">
-    <title>TunaiOS — A desktop that feels like yours</title>
-    <link rel="icon" href="assets/tunai-mark.svg" type="image/svg+xml">
+    <meta name="description" content="A welcoming Debian-based desktop for players, beginners, and everyone who loves to customize. Discover TunaiOS by Kubcix.">
+    <title>TunaiOS — Make your desktop yours</title>
+    <link rel="icon" href="assets/tunai-logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header" id="top">
       <a class="brand" href="#top" aria-label="TunaiOS home">
-        <img src="assets/tunai-mark.svg" width="36" height="36" alt="">
-        <span>Tunai<span class="brand-light">OS</span></span>
+        <img class="brand-wordmark" src="assets/tunai-wordmark.png" width="145" height="48" alt="TunaiOS">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
         <span></span><span></span>
       </button>
       <nav class="navigation" id="primary-nav" aria-label="Main navigation">
         <a href="#overview">Overview</a>
-        <a href="#highlights">Highlights</a>
+        <a href="#customize">Make it yours</a>
         <a href="#requirements">Requirements</a>
-        <a class="nav-cta" href="#requirements">Explore TunaiOS <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta nav-help" href="help.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book-open"></use></svg> Help Center</a>
       </nav>
     </header>
 
@@ -33,11 +32,11 @@
         <div class="hero-orb hero-orb-two"></div>
         <div class="hero-content">
           <div class="eyebrow"><span class="live-dot"></span> A Linux desktop by Kubcix</div>
-          <h1>Your computer.<br>Your <span class="gradient-text">kind of OS.</span></h1>
-          <p class="hero-copy">Meet TunaiOS. A fresh take on the Linux desktop, built on Debian and made for whatever you want to do next.</p>
+          <h1>Ready to play.<br><span class="gradient-text">Yours to shape.</span></h1>
+          <p class="hero-copy">A friendly place to start for Linux beginners, players, and people who love making their desktop feel like their own. Meet TunaiOS.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#highlights">Discover TunaiOS <span aria-hidden="true">↗</span></a>
-            <a class="button button-quiet" href="#requirements"><span class="play-icon" aria-hidden="true">↓</span> Check requirements</a>
+            <a class="button button-primary" href="#customize">Find your desktop <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button button-quiet" href="help.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-help"></use></svg> Open Help Center</a>
           </div>
           <div class="hero-facts">
             <span><span class="fact-dot"></span> Debian-based</span>
@@ -53,71 +52,90 @@
             <div class="desktop-topbar">
               <div class="window-dots"><i></i><i></i><i></i></div>
               <span class="window-label">tunai://home</span>
-              <span class="topbar-icon">⌕</span>
+              <svg class="icon topbar-icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
             </div>
             <div class="desktop-scene">
               <div class="scene-light scene-light-a"></div>
               <div class="scene-light scene-light-b"></div>
               <div class="scene-grid"></div>
-              <div class="scene-logo">
-                <img src="assets/tunai-mark.svg" width="62" height="62" alt="">
-                <span>tunai<span>os</span></span>
-              </div>
+              <img class="scene-logo" src="assets/tunai-logo.png" width="60" height="42" alt="TunaiOS">
               <span class="scene-coordinate">A DESKTOP, REIMAGINED</span>
-              <span class="scene-version">v 01.07</span>
+              <span class="scene-version">MADE YOURS</span>
             </div>
-            <div class="desktop-dock">
-              <span class="dock-app app-blue">◈</span>
-              <span class="dock-app app-violet">▤</span>
-              <span class="dock-app app-cyan">⌘</span>
+            <div class="desktop-dock" aria-hidden="true">
+              <span class="dock-app app-blue"><svg class="icon"><use href="assets/icons.svg#grid"></use></svg></span>
+              <span class="dock-app app-violet"><svg class="icon"><use href="assets/icons.svg#folder"></use></svg></span>
+              <span class="dock-app app-cyan"><svg class="icon"><use href="assets/icons.svg#terminal"></use></svg></span>
               <span class="dock-separator"></span>
-              <span class="dock-app app-green">◉</span>
-              <span class="dock-app app-orange">▧</span>
+              <span class="dock-app app-green"><svg class="icon"><use href="assets/icons.svg#gamepad"></use></svg></span>
+              <span class="dock-app app-orange"><svg class="icon"><use href="assets/icons.svg#image"></use></svg></span>
               <span class="dock-time">10:42</span>
             </div>
-            <div class="desktop-side-label">DESIGNED FOR THE EVERYDAY <span>— TUNAI OS</span></div>
+            <div class="desktop-side-label">YOUR DESKTOP, YOUR RULES <span>— TUNAI OS</span></div>
           </div>
-          <div class="float-card float-card-left"><span class="float-icon">✳</span><span><b>Linux kernel</b><small>7.4 · Up to date</small></span><span class="status-check">✓</span></div>
-          <div class="float-card float-card-right"><span class="plasma-mark">◈</span><span><b>KDE Plasma</b><small>Desktop 6.7.4</small></span></div>
+          <div class="float-card float-card-left"><svg class="icon float-icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg><span><b>Linux kernel</b><small>7.4 · Up to date</small></span><span class="status-check"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg></span></div>
+          <div class="float-card float-card-right"><svg class="icon plasma-mark" aria-hidden="true"><use href="assets/icons.svg#sliders"></use></svg><span><b>KDE Plasma</b><small>Make it your own</small></span></div>
         </div>
-        <a class="scroll-hint" href="#highlights"><span></span> SCROLL TO EXPLORE</a>
+        <a class="scroll-hint" href="#customize"><span></span> SCROLL TO EXPLORE</a>
         <span class="hero-index">01 <span>—</span> 03</span>
       </section>
 
-      <section class="intro section-wrap" id="highlights">
-        <div class="section-kicker"><span>01</span> / THE TUNAI DIFFERENCE</div>
+      <section class="intro section-wrap" id="customize">
+        <div class="section-kicker"><span>01</span> / MADE FOR YOUR KIND OF DESKTOP</div>
         <div class="intro-heading">
-          <h2>Familiar at first.<br><span class="muted-heading">All yours after.</span></h2>
-          <p>Everything you need for a capable, comfortable desktop—on a dependable Debian foundation and with the freedom to make it your own.</p>
+          <h2>Start simple.<br><span class="muted-heading">Make it yours.</span></h2>
+          <p>For your first Linux steps, your next gaming session, or that wallpaper-and-widgets setup you can't stop tweaking.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <span class="feature-number">01 — FOUNDATION</span>
-            <div class="feature-icon icon-debian">◌</div>
-            <h3>A solid starting point.</h3>
-            <p>Built on Debian, TunaiOS starts with a proven Linux foundation you can count on.</p>
-            <span class="card-arrow" aria-hidden="true">↗</span>
+            <span class="feature-number">01 — A FRIENDLY START</span>
+            <div class="feature-icon icon-debian"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#hand"></use></svg></div>
+            <h3>New to Linux? You're welcome.</h3>
+            <p>A familiar desktop and a lightweight Help Center make it easier to find your way around.</p>
+            <a class="card-link" href="help.html">Explore the guides <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
           </article>
           <article class="feature-card">
-            <span class="feature-number">02 — DESKTOP</span>
-            <div class="feature-icon icon-plasma">✳</div>
-            <h3>Your space, your way.</h3>
-            <p>KDE Plasma 6.7.4 brings a flexible desktop that adapts to the way you like to work.</p>
-            <span class="card-arrow" aria-hidden="true">↗</span>
+            <span class="feature-number">02 — READY FOR PLAY</span>
+            <div class="feature-icon icon-plasma"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#gamepad"></use></svg></div>
+            <h3>More time for game night.</h3>
+            <p>A capable Linux foundation for players. Game compatibility depends on each game, hardware, and drivers.</p>
+            <a class="card-link" href="https://www.reddit.com/r/TunaiOS" target="_blank" rel="noopener noreferrer">Meet the community <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
           </article>
           <article class="feature-card">
-            <span class="feature-number">03 — KERNEL</span>
-            <div class="feature-icon icon-kernel">⌁</div>
-            <h3>Linux at the core.</h3>
-            <p>With Linux kernel 7.4 at its heart, TunaiOS is made to put your hardware to work.</p>
-            <span class="card-arrow" aria-hidden="true">↗</span>
+            <span class="feature-number">03 — MAKE IT YOURS</span>
+            <div class="feature-icon icon-kernel"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sliders"></use></svg></div>
+            <h3>Change the whole vibe.</h3>
+            <p>KDE Plasma gives you room to personalize your panels, wallpaper, themes, shortcuts, and more.</p>
+            <a class="card-link" href="help.html#desktop-basics">Make yourself at home <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
           </article>
+        </div>
+      </section>
+
+      <section class="community-section" id="community">
+        <div class="community-inner">
+          <div class="section-kicker"><span>02</span> / COME SAY HI</div>
+          <div class="community-heading">
+            <div>
+              <h2>Good people.<br><span class="muted-heading">A little help goes a long way.</span></h2>
+              <p>Questions, a cool setup, or a bug to report? Find the TunaiOS community wherever you feel at home.</p>
+            </div>
+            <a class="button button-primary discord-cta" href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg> Join Discord <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </div>
+          <div class="social-grid" aria-label="TunaiOS social links">
+            <a class="social-link social-discord" href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg><span>Discord<small>Talk with the community</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://github.com/Kubcix/TunaiOS" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg><span>GitHub<small>Explore the project</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.youtube.com/@tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#youtube"></use></svg><span>YouTube<small>Watch TunaiOS</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.reddit.com/r/TunaiOS" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reddit"></use></svg><span>Reddit<small>Meet other users</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://x.com/KubaMaxe227" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x"></use></svg><span>X<small>Follow along</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.tiktok.com/@tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#tiktok"></use></svg><span>TikTok<small>See more TunaiOS</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link social-donate" href="https://ko-fi.com/tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg><span>Ko-fi<small>Support the project</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </div>
         </div>
       </section>
 
       <section class="spec-section" id="requirements">
         <div class="spec-inner">
-          <div class="section-kicker"><span>02</span> / BEFORE YOU BEGIN</div>
+          <div class="section-kicker"><span>03</span> / BEFORE YOU BEGIN</div>
           <div class="spec-heading">
             <h2>Room to run.<br><span class="muted-heading">Ready for more.</span></h2>
             <p>Check how your hardware stacks up. TunaiOS runs on capable 64-bit x86_64 or ARM systems.</p>
@@ -125,39 +143,37 @@
           <div class="spec-table-wrap">
             <div class="spec-table" role="table" aria-label="TunaiOS minimum and recommended system requirements">
               <div class="spec-row spec-header" role="row">
-                <span role="columnheader">SYSTEM SPECS</span><span class="minimum-label" role="columnheader">MINIMUM</span><span class="recommended-label" role="columnheader">RECOMMENDED <span class="recommend-star">✳</span></span>
+                <span role="columnheader">SYSTEM SPECS</span><span class="minimum-label" role="columnheader">MINIMUM</span><span class="recommended-label" role="columnheader">RECOMMENDED</span>
               </div>
-              <div class="spec-row" role="row"><span class="spec-name"><span class="spec-icon">⌘</span> Processor</span><span role="cell">2-core · 1.7 GHz · 64-bit</span><span role="cell">4-core · 2.2 GHz · 64-bit</span></div>
-              <div class="spec-row" role="row"><span class="spec-name"><span class="spec-icon">◈</span> Graphics</span><span role="cell">Vulkan 1.1</span><span role="cell">Vulkan 1.3</span></div>
-              <div class="spec-row" role="row"><span class="spec-name"><span class="spec-icon">▤</span> Memory</span><span role="cell">3 GB RAM</span><span role="cell">8 GB RAM</span></div>
-              <div class="spec-row" role="row"><span class="spec-name"><span class="spec-icon">▰</span> Storage</span><span role="cell">25 GB</span><span role="cell">50 GB</span></div>
-              <div class="spec-row" role="row"><span class="spec-name"><span class="spec-icon">⛨</span> Firmware &amp; security</span><span role="cell">Legacy BIOS or UEFI</span><span role="cell">UEFI · Secure Boot · TPM 2.0</span></div>
-              <div class="spec-note"><span class="note-icon">i</span> Processor architectures supported: x86_64 and ARM.</div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg> Processor</span><span role="cell">2-core · 1.7 GHz · 64-bit</span><span role="cell">4-core · 2.2 GHz · 64-bit</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#gpu"></use></svg> Graphics</span><span role="cell">Vulkan 1.1</span><span role="cell">Vulkan 1.3</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#memory"></use></svg> Memory</span><span role="cell">3 GB RAM</span><span role="cell">8 GB RAM</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#storage"></use></svg> Storage</span><span role="cell">25 GB</span><span role="cell">50 GB</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg> Firmware &amp; security</span><span role="cell">Legacy BIOS or UEFI</span><span role="cell">UEFI · Secure Boot · TPM 2.0</span></div>
+              <div class="spec-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"></use></svg> Processor architectures supported: x86_64 and ARM.</div>
             </div>
           </div>
+          <a class="spec-help-link" href="help.html#specifications">Need a hand understanding the specs? <span>Visit the Help Center <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></span></a>
         </div>
       </section>
 
       <section class="closing">
-        <div class="closing-mark"><img src="assets/tunai-mark.svg" width="39" height="39" alt=""></div>
+        <img class="closing-logo" src="assets/tunai-logo.png" width="50" height="34" alt="">
         <div>
           <span class="section-kicker">MADE BY KUBCIX</span>
-          <h2>Make room for <span class="gradient-text">what's next.</span></h2>
-          <p>A considered Linux desktop, with space to make it your own.</p>
+          <h2>A desktop with room to be <span class="gradient-text">you.</span></h2>
+          <p>Curious? Start exploring—or pop open the Help Center any time.</p>
         </div>
-        <a class="button button-primary closing-link" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+        <a class="button button-primary closing-link" href="help.html">Visit Help Center <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
         <div class="closing-orb"></div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="brand footer-brand" href="#top">
-        <img src="assets/tunai-mark.svg" width="30" height="30" alt="">
-        <span>Tunai<span class="brand-light">OS</span></span>
-      </a>
+      <a class="footer-brand" href="#top" aria-label="TunaiOS home"><img src="assets/tunai-wordmark.png" width="130" height="43" alt="TunaiOS"></a>
       <span class="footer-caption">A desktop with room to be yours.</span>
-      <span class="footer-credit">Built on Linux. Made by <a href="#top">Kubcix</a>.</span>
-      <a class="footer-top" href="#top" aria-label="Back to top">↑</a>
+      <span class="footer-credit">Built on Linux. Made by <a href="https://github.com/Kubcix" target="_blank" rel="noopener noreferrer">Kubcix</a>.</span>
+      <a class="footer-top" href="#top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg></a>
     </footer>
   </body>
 </html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080d16">
+    <meta name="description" content="Friendly TunaiOS guides for desktop basics, keyboard shortcuts, TunStore, games, and troubleshooting.">
+    <title>Help Center — TunaiOS</title>
+    <link rel="icon" href="assets/tunai-logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="help-page">
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="TunaiOS home">
+        <img class="brand-wordmark" src="assets/tunai-wordmark.png" width="145" height="48" alt="TunaiOS">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="#quick-start">Getting started</a>
+        <a href="#shortcuts">Shortcuts</a>
+        <a class="nav-cta nav-help" href="#support"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#message-circle"></use></svg> Get live help</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="help-hero">
+        <div class="hero-orb hero-orb-one"></div>
+        <div class="section-kicker"><span>TUNAIOS / SUPPORT</span> · HERE WHEN YOU NEED IT</div>
+        <h1>A hand when<br><span class="gradient-text">you need one.</span></h1>
+        <p>New to Linux? Looking for a shortcut? Just want to tweak your desktop? Start with a guide, or search for what you need.</p>
+        <label class="help-search">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+          <span class="visually-hidden">Search help topics</span>
+          <input id="help-search" type="search" placeholder="Try “screenshot” or “customize”" autocomplete="off">
+          <kbd>SEARCH</kbd>
+        </label>
+        <p class="help-search-status" id="help-search-status" aria-live="polite"></p>
+      </section>
+
+      <section class="help-content">
+        <div class="help-content-inner">
+          <div class="section-kicker"><span>01</span> / FIND YOUR WAY AROUND</div>
+          <div class="help-intro">
+            <h2>Good to know.<br><span class="muted-heading">Easy to find.</span></h2>
+            <p>Simple, straight-to-the-point guides to help you get comfortable with TunaiOS, one step at a time.</p>
+          </div>
+
+          <nav class="help-jump-grid" aria-label="Help topics">
+            <a class="help-jump" href="#quick-start" data-help-item data-search-text="beginner getting started desktop settings dolphin files"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#monitor"></use></svg><span>Getting started<small>Your first steps on the desktop</small></span><svg class="icon jump-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="help-jump" href="#shortcuts" data-help-item data-search-text="keyboard shortcuts meta print screen screenshot terminal snap window"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#keyboard"></use></svg><span>Keyboard shortcuts<small>Handy keys to know</small></span><svg class="icon jump-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="help-jump" href="#apps" data-help-item data-search-text="tunstore apps dolphin kde connect spectacle konsole terminal"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"></use></svg><span>TunStore &amp; apps<small>Find apps and daily tools</small></span><svg class="icon jump-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="help-jump" href="#performance" data-help-item data-search-text="system monitor performance processes memory ram end task troubleshooting"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#activity"></use></svg><span>Performance &amp; fixes<small>See what's going on</small></span><svg class="icon jump-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="help-jump" href="#specifications" data-help-item data-search-text="system specifications hardware requirements cpu gpu vulkan ram disk firmware"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg><span>System specifications<small>Check your hardware</small></span><svg class="icon jump-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </nav>
+
+          <article class="help-article" id="quick-start" data-help-item data-search-text="getting started beginner start menu meta settings customize display wifi bluetooth power dolphin file manager kde connect android iphone">
+            <div class="help-article-title"><span class="help-article-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#compass"></use></svg></span><div><span class="feature-number">01 — THE DESKTOP</span><h3>Getting started &amp; desktop basics</h3></div></div>
+            <div class="guide-grid">
+              <div class="guide-item"><strong>Find an app</strong><p>Open the application launcher in the bottom-left corner, or press <kbd>Meta</kbd>, then type to search for an app.</p></div>
+              <div class="guide-item"><strong>Find your files</strong><p>Open Dolphin with <kbd>Meta</kbd> + <kbd>E</kbd> to browse files, USB drives, and network shares.</p></div>
+              <div class="guide-item"><strong>Make yourself at home</strong><p>Open System Settings to personalize your wallpaper, theme, display scaling, Wi-Fi, Bluetooth, and power options.</p></div>
+              <div class="guide-item"><strong>Connect your phone</strong><p>Pair a phone with KDE Connect for handy features like notifications, shared clipboard, and wireless file transfers.</p></div>
+            </div>
+          </article>
+
+          <article class="help-article" id="shortcuts" data-help-item data-search-text="keyboard shortcuts meta start dolphin file manager desktop window left right screenshot spectacle print screen terminal konsole system monitor ctrl shift escape tty">
+            <div class="help-article-title"><span class="help-article-icon help-violet"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#keyboard"></use></svg></span><div><span class="feature-number">02 — YOUR HANDY KEYS</span><h3>Keyboard shortcuts</h3></div></div>
+            <div class="shortcut-table-wrap">
+              <table class="shortcut-table">
+                <thead><tr><th scope="col">SHORTCUT</th><th scope="col">WHAT IT DOES</th></tr></thead>
+                <tbody>
+                  <tr data-help-item data-search-text="meta launcher search open apps start"><td><kbd>Meta</kbd></td><td>Open the application launcher and search for apps.</td></tr>
+                  <tr data-help-item data-search-text="meta e dolphin file manager"><td><kbd>Meta</kbd> + <kbd>E</kbd></td><td>Open Dolphin, the file manager.</td></tr>
+                  <tr data-help-item data-search-text="meta d desktop minimize windows"><td><kbd>Meta</kbd> + <kbd>D</kbd></td><td>Show the desktop.</td></tr>
+                  <tr data-help-item data-search-text="meta left right snap window"><td><kbd>Meta</kbd> + <kbd>←</kbd> / <kbd>→</kbd></td><td>Snap the active window to the left or right side.</td></tr>
+                  <tr data-help-item data-search-text="screenshot screen recording spectacle print screen"><td><kbd>Meta</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> or <kbd>Print Screen</kbd></td><td>Open Spectacle to capture your screen. Available options can vary with your setup.</td></tr>
+                  <tr data-help-item data-search-text="terminal konsole ctrl alt t"><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></td><td>Open Konsole, if this shortcut is configured.</td></tr>
+                  <tr data-help-item data-search-text="system monitor processes ctrl shift escape"><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd></td><td>Open System Monitor.</td></tr>
+                  <tr data-help-item data-search-text="tty text terminal graphical session ctrl alt f1 f2 f6"><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F2</kbd>–<kbd>F6</kbd></td><td>Switch to a text console (TTY) on many systems. Use <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F1</kbd> to return to the graphical session; function-key assignments may vary.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="help-article" id="apps" data-help-item data-search-text="tunstore store app apps install dolphin kde connect spectacle screenshot konsole terminal system monitor">
+            <div class="help-article-title"><span class="help-article-icon help-green"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"></use></svg></span><div><span class="feature-number">03 — LITTLE TOOLS, BIG HELP</span><h3>TunStore &amp; everyday apps</h3></div></div>
+            <p class="article-lead">Find TunStore in your application launcher to explore the apps available for TunaiOS. Here are a few useful tools to look for:</p>
+            <div class="app-list">
+              <div data-help-item data-search-text="dolphin files usb file manager"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#folder"></use></svg><span><strong>Dolphin</strong><small>Browse files, removable drives, and network locations.</small></span></div>
+              <div data-help-item data-search-text="kde connect phone android iphone clipboard notifications"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#device"></use></svg><span><strong>KDE Connect</strong><small>Connect a phone to share notifications, files, and more.</small></span></div>
+              <div data-help-item data-search-text="spectacle screenshot screen capture recording"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#image"></use></svg><span><strong>Spectacle</strong><small>Capture a screenshot or record your screen.</small></span></div>
+              <div data-help-item data-search-text="konsole terminal command line"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#terminal"></use></svg><span><strong>Konsole</strong><small>A terminal for commands, whenever you're ready.</small></span></div>
+            </div>
+          </article>
+
+          <article class="help-article" id="performance" data-help-item data-search-text="system monitor performance processes ram memory cpu disk network end task performance mode nice run new task troubleshooting">
+            <div class="help-article-title"><span class="help-article-icon help-cyan"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#activity"></use></svg></span><div><span class="feature-number">04 — WHEN SOMETHING FEELS OFF</span><h3>System Monitor &amp; troubleshooting</h3></div></div>
+            <div class="guide-grid">
+              <div class="guide-item"><strong>See what's using your system</strong><p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> to open System Monitor. Check running processes and CPU, memory, disk, and network activity.</p></div>
+              <div class="guide-item"><strong>Close an unresponsive app</strong><p>Select the app or process in System Monitor and choose <strong>End Task</strong> from the action bar. Save work when you can—closing an app may discard unsaved changes.</p></div>
+              <div class="guide-item"><strong>Give your active app more room</strong><p>If available in your TunaiOS build, Performance Mode can lower a background task's CPU priority. Use this carefully; background tasks may take longer.</p></div>
+              <div class="guide-item"><strong>Start a new task</strong><p>Use <strong>Run New Task</strong> in System Monitor to launch a command or application. Only run commands you understand and trust.</p></div>
+            </div>
+            <p class="help-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"></use></svg> The native C++ System Monitor typically uses around 60–82 MB of RAM. Actual memory use varies by device and what is running.</p>
+          </article>
+
+          <article class="help-article" id="specifications" data-help-item data-search-text="system specifications hardware minimum recommended processor cpu x86 arm vulkan gpu graphics ram memory disk storage bios uefi secure boot tpm">
+            <div class="help-article-title"><span class="help-article-icon help-orange"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg></span><div><span class="feature-number">05 — CHECK YOUR SETUP</span><h3>System specifications</h3></div></div>
+            <p class="article-lead">TunaiOS supports 64-bit x86_64 and ARM processors. The recommended column gives your desktop and games more room to breathe.</p>
+            <div class="shortcut-table-wrap">
+              <table class="shortcut-table requirements-table">
+                <thead><tr><th scope="col">COMPONENT</th><th scope="col">MINIMUM</th><th scope="col">RECOMMENDED</th></tr></thead>
+                <tbody>
+                  <tr data-help-item data-search-text="processor cpu core ghz x86 arm"><th scope="row">Processor</th><td>2-core · 1.7 GHz · 64-bit</td><td>4-core · 2.2 GHz · 64-bit</td></tr>
+                  <tr data-help-item data-search-text="graphics gpu vulkan"><th scope="row">Graphics</th><td>Vulkan 1.1</td><td>Vulkan 1.3</td></tr>
+                  <tr data-help-item data-search-text="memory ram"><th scope="row">Memory</th><td>3 GB RAM</td><td>8 GB RAM</td></tr>
+                  <tr data-help-item data-search-text="disk storage space"><th scope="row">Storage</th><td>25 GB</td><td>50 GB</td></tr>
+                  <tr data-help-item data-search-text="firmware bios uefi secure boot tpm security"><th scope="row">Firmware &amp; security</th><td>Legacy BIOS or UEFI</td><td>UEFI · Secure Boot · TPM 2.0</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <section class="help-support" id="support">
+            <div class="help-support-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#message-circle"></use></svg></div>
+            <div><span class="feature-number">STILL NEED A HAND?</span><h3>Real people. Friendly help.</h3><p>Ask in Discord for community support, including voice or screen-share help when available. Share your setup on Reddit, or report a bug on GitHub.</p></div>
+            <div class="help-support-links">
+              <a class="button button-primary" href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg> Ask on Discord <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+              <a class="button button-quiet" href="https://github.com/Kubcix/TunaiOS/issues" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Report an issue <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+              <a class="button button-quiet" href="https://www.reddit.com/r/TunaiOS" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reddit"></use></svg> Visit Reddit <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html" aria-label="TunaiOS home"><img src="assets/tunai-wordmark.png" width="130" height="43" alt="TunaiOS"></a>
+      <span class="footer-caption">A little help, whenever you need it.</span>
+      <span class="footer-credit"><a href="index.html">Back to TunaiOS</a></span>
+      <a class="footer-top" href="#top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg></a>
+    </footer>
+  </body>
+</html>
