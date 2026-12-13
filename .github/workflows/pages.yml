@@ -3,6 +3,12 @@ name: Deploy website to GitHub Pages
 on:
   push:
     branches: [main]
+    paths:
+      - .nojekyll
+      - assets/**
+      - index.html
+      - script.js
+      - styles.css
   workflow_dispatch:
 
 permissions:

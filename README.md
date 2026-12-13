@@ -5,8 +5,9 @@ TunaiOS is based on Debian 14 Forky and created by Kubcix, featuring KDE Plasma
 
 ## Website
 
-The TunaiOS website is published with GitHub Pages from the `main` branch:
-https://kubcix.github.io/TunaiOS/
+The TunaiOS website is published with GitHub Pages from the `main` branch at
+https://kubcix.github.io/TunaiOS/ after GitHub Pages is enabled in the
+repository settings with **GitHub Actions** as the build source.
 
 ## System requirements
 
