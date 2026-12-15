@@ -24,6 +24,10 @@ button { font: inherit; }
 .brand img { display: block; }
 .brand-light { color: #8291a7; font-weight: 500; }
 .navigation { display: flex; align-items: center; gap: 38px; color: #a7b3c4; font-size: 13px; }
+.nav-social { display: flex; align-items: center; gap: 8px; margin-left: 4px; }
+.nav-social a { width: 22px; height: 22px; display: grid; place-items: center; color: #9fb0c4; }
+.nav-social .icon { width: 16px; height: 16px; }
+.nav-social a:hover { color: #eef6ff; }
 .navigation > a:not(.nav-cta) { transition: color .2s ease; }
 .navigation > a:not(.nav-cta):hover, .footer-credit a:hover { color: white; }
 .nav-cta { margin-left: 9px; padding: 11px 16px; border: 1px solid rgba(145, 177, 220, .2); border-radius: 6px; color: #eef4fc; transition: background .2s, border-color .2s; }
@@ -183,10 +187,13 @@ h1 { margin: 0; font-size: clamp(52px, 5.7vw, 75px); line-height: .99; letter-sp
   .menu-toggle span { height: 1px; width: 17px; background: #dce6f1; transition: transform .2s; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3px) rotate(-45deg); }
-  .navigation { position: absolute; top: 69px; right: 0; left: 0; padding: 11px 22px 18px; display: none; flex-direction: column; align-items: stretch; gap: 0; border-bottom: 1px solid var(--line); background: #0a1019; }
+  .navigation { position: fixed; z-index: 20; inset: 69px 0 0; padding: 18px 22px 28px; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 0; border-top: 1px solid rgba(165, 187, 220, .09); background: rgba(8, 13, 22, .98); }
   .navigation.is-open { display: flex; }
-  .navigation > a:not(.nav-cta) { padding: 13px 0; }
-  .nav-cta { margin: 8px 0 0; text-align: center; }
+  .navigation > a:not(.nav-cta) { width: 100%; max-width: 330px; padding: 16px 0; border-bottom: 1px solid rgba(165, 187, 220, .07); text-align: center; color: #eef4fc; font-size: 16px; }
+  .nav-social { order: 5; margin: 23px 0 15px; gap: 22px; }
+  .nav-social a { width: 28px; height: 28px; }
+  .nav-social .icon { width: 19px; height: 19px; }
+  .nav-cta { order: 6; width: 160px; margin: 0; text-align: center; }
   .hero { min-height: 0; padding: 67px 24px 67px; grid-template-columns: 1fr; gap: 32px; }
   .eyebrow { margin-bottom: 22px; }
   h1 { font-size: clamp(53px, 12vw, 70px); letter-spacing: -4.4px; }
@@ -337,6 +344,13 @@ kbd { padding: 2px 6px; border: 1px solid rgba(165,187,220,.19); border-radius: 
 .app-list small { margin-top: 4px; color: #929fb1; font-size: 9px; line-height: 1.5; }
 .help-note { display: flex; align-items: flex-start; gap: 8px; margin: 16px 0 0; color: #8999ad; font-size: 9px; line-height: 1.7; }
 .help-note .icon { width: 14px; height: 14px; flex: 0 0 14px; color: #7ebbec; }
+.faq-sections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.faq-sections section { padding: 14px; border: 1px solid rgba(165, 187, 220, .075); border-radius: 5px; background: rgba(15, 24, 37, .68); }
+.faq-sections h4 { margin: 0 0 10px; color: #8193a8; font: 8px var(--mono); letter-spacing: .8px; text-transform: uppercase; }
+.faq-sections details { border-top: 1px solid rgba(165, 187, 220, .07); }
+.faq-sections details:first-of-type { border-top: 0; }
+.faq-sections summary { padding: 11px 20px 11px 0; color: #dce5ef; font-size: 10px; font-weight: 600; cursor: pointer; }
+.faq-sections details p { margin: 0 0 12px; color: #9baabc; font-size: 9px; line-height: 1.8; }
 .help-support { display: grid; grid-template-columns: 39px minmax(220px, .8fr) 1.2fr; align-items: center; gap: 15px; margin-top: 18px; padding: 22px; border: 1px solid rgba(96,164,224,.18); border-radius: 7px; background: linear-gradient(120deg, rgba(20,40,61,.64), rgba(11,18,29,.82)); scroll-margin-top: 90px; }
 .help-support-icon { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(105,179,241,.14); border-radius: 8px; background: rgba(69,149,216,.09); color: #7fc4fa; }
 .help-support-icon .icon { width: 19px; height: 19px; }
@@ -400,4 +414,8 @@ kbd { padding: 2px 6px; border: 1px solid rgba(165,187,220,.19); border-radius: 
   .help-support h3 { font-size: 14px; }
   .help-support-links { gap: 7px; }
   .help-support-links .button { flex: 1 1 130px; }
+  .faq-sections { grid-template-columns: 1fr; gap: 8px; }
+  .faq-sections section { padding: 12px; }
+  .faq-sections summary { font-size: 11px; }
+  .faq-sections details p { font-size: 10px; }
 }
