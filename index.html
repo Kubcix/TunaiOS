@@ -38,53 +38,57 @@
 
     <main>
       <section class="hero" id="overview">
-        <div class="hero-orb hero-orb-one"></div>
-        <div class="hero-orb hero-orb-two"></div>
         <div class="hero-content">
-          <div class="eyebrow"><span class="live-dot"></span> A Linux desktop by Kubcix</div>
-          <h1>Ready to play.<br><span class="gradient-text">Yours to shape.</span></h1>
-          <p class="hero-copy">A friendly place to start for Linux beginners, players, and people who love making their desktop feel like their own. Meet TunaiOS.</p>
+          <div class="eyebrow"><span class="live-dot"></span> DEBIAN 14 · KDE PLASMA 6.7.4</div>
+          <h1>Your desktop.<br><span class="gradient-text">Your next move.</span></h1>
+          <p class="hero-copy">A fast, lightweight Linux desktop for work, play, and everything you want to customize. Built by Kubcix on a clean, open foundation.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#customize">Find your desktop <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-            <a class="button button-quiet" href="help.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-help"></use></svg> Open Help Center</a>
+            <a class="button button-primary" href="#requirements">Get TunaiOS <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button button-quiet" href="#customize">Explore the system <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
           </div>
           <div class="hero-facts">
-            <span><span class="fact-dot"></span> Debian-based</span>
+            <span><span class="fact-dot"></span> No forced AI</span>
             <span><span class="fact-divider"></span></span>
-            <span>KDE Plasma 6.7.4</span>
+            <span>No snapd</span>
             <span><span class="fact-divider"></span></span>
-            <span>Linux 7.4 kernel</span>
+            <span>Proton-ready</span>
           </div>
         </div>
-        <div class="hero-art" aria-label="A preview of the TunaiOS desktop">
-          <div class="art-glow"></div>
-          <div class="desktop-window">
-            <div class="desktop-topbar">
-              <div class="window-dots"><i></i><i></i><i></i></div>
-              <span class="window-label">tunai://home</span>
-              <svg class="icon topbar-icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+        <div class="control-stage" aria-label="TunaiOS desktop control center preview">
+          <div class="control-window">
+            <div class="control-header">
+              <img src="assets/tunai-logo.png" width="28" height="28" alt="">
+              <div><strong>Tunai Control</strong><span>System overview</span></div>
+              <span class="control-status"><i></i> All systems ready</span>
             </div>
-            <div class="desktop-scene">
-              <div class="scene-light scene-light-a"></div>
-              <div class="scene-light scene-light-b"></div>
-              <div class="scene-grid"></div>
-              <img class="scene-logo" src="assets/tunai-logo.png" width="60" height="42" alt="TunaiOS">
-              <span class="scene-coordinate">A DESKTOP, REIMAGINED</span>
-              <span class="scene-version">MADE YOURS</span>
+            <div class="control-grid">
+              <article class="control-card control-main">
+                <span class="control-label">DESKTOP</span>
+                <div class="desktop-visual">
+                  <div class="desktop-wall"></div>
+                  <img src="assets/tunai-logo.png" width="74" height="52" alt="">
+                  <span>Plasma 6.7.4</span>
+                </div>
+                <div class="control-dock"><span><svg class="icon"><use href="assets/icons.svg#grid"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#folder"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#monitor"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#terminal"></use></svg></span></div>
+              </article>
+              <article class="control-card control-system">
+                <span class="control-label">SYSTEM LOAD</span>
+                <div class="meter-row"><span>CPU</span><b>12%</b><i><em style="width:12%"></em></i></div>
+                <div class="meter-row"><span>Memory</span><b>3.4 GB</b><i><em style="width:43%"></em></i></div>
+                <div class="meter-row"><span>Storage</span><b>18 GB</b><i><em style="width:36%"></em></i></div>
+              </article>
+              <article class="control-card control-gaming">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#gamepad"></use></svg>
+                <div><strong>Gaming ready</strong><span>Proton · Bottles · Steam</span></div>
+              </article>
+              <article class="control-card control-store">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"></use></svg>
+                <div><strong>TunStore</strong><span>.deb · Flatpak</span></div>
+              </article>
             </div>
-            <div class="desktop-dock" aria-hidden="true">
-              <span class="dock-app app-blue"><svg class="icon"><use href="assets/icons.svg#grid"></use></svg></span>
-              <span class="dock-app app-violet"><svg class="icon"><use href="assets/icons.svg#folder"></use></svg></span>
-              <span class="dock-app app-cyan"><svg class="icon"><use href="assets/icons.svg#terminal"></use></svg></span>
-              <span class="dock-separator"></span>
-              <span class="dock-app app-green"><svg class="icon"><use href="assets/icons.svg#gamepad"></use></svg></span>
-              <span class="dock-app app-orange"><svg class="icon"><use href="assets/icons.svg#image"></use></svg></span>
-              <span class="dock-time">10:42</span>
-            </div>
-            <div class="desktop-side-label">YOUR DESKTOP, YOUR RULES <span>— TUNAI OS</span></div>
           </div>
-          <div class="float-card float-card-left"><svg class="icon float-icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg><span><b>Linux kernel</b><small>7.4 · Up to date</small></span><span class="status-check"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg></span></div>
-          <div class="float-card float-card-right"><svg class="icon plasma-mark" aria-hidden="true"><use href="assets/icons.svg#sliders"></use></svg><span><b>KDE Plasma</b><small>Make it your own</small></span></div>
+          <div class="system-chip system-chip-left"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg><span><b>Privacy first</b><small>No forced telemetry</small></span></div>
+          <div class="system-chip system-chip-right"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg><span><b>Linux 7.4</b><small>Modern kernel</small></span></div>
         </div>
         <a class="scroll-hint" href="#customize"><span></span> SCROLL TO EXPLORE</a>
         <span class="hero-index">01 <span>—</span> 03</span>
