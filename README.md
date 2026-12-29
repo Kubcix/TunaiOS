@@ -1,7 +1,7 @@
 # TunaiOS
 
 TunaiOS is based on Debian 14 Forky and created by Kubcix, featuring KDE Plasma
-6.7.4 and the Linux 7.4 kernel.
+6.8.4 and the Linux 7.4 kernel.
 
 ## Website
 
