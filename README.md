@@ -5,12 +5,20 @@ TunaiOS is based on Debian 14 Forky and created by Kubcix, featuring KDE Plasma
 
 ## Website
 
-The TunaiOS website is published with GitHub Pages from the `main` branch at
-https://kubcix.github.io/TunaiOS/ after GitHub Pages is enabled in the
-repository settings with **GitHub Actions** as the build source.
+The website files live in `website/` and are published with GitHub Pages from
+the `main` branch at https://kubcix.github.io/TunaiOS/ after GitHub Pages is
+enabled in the repository settings with **GitHub Actions** as the build source.
 
-The standalone Help Center is available at
-https://kubcix.github.io/TunaiOS/help.html.
+The Help Center is available at https://kubcix.github.io/TunaiOS/help.html.
+
+The installed system uses approximately 900–1530 MB of RAM and occupies about
+16.5 GB of disk space. Actual memory use varies with hardware and running apps.
+Preinstalled apps include KDE Discover, Firefox, Konsole, Shotwell, Clapper,
+KWrite, KDE Connect and KDE Connect SMS, Resources, GNOME Calculator,
+Spectacle, Ark, KWalletManager, KDE Partition Manager, Menu Editor, Emoji
+Selector, TunaiOS Hello, Filelight, and Btrfs Assistant. Bottles can be
+installed separately; the current download is amd64 only, with ARM support
+coming soon.
 
 ## System requirements
 

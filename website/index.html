@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080d16">
-    <meta name="description" content="A welcoming Debian-based desktop for players, beginners, and everyone who loves to customize. Discover TunaiOS by Kubcix.">
+    <meta name="description" content="Meet TunaiOS, a KDE Plasma 6.8.4 desktop with a thoughtful set of preinstalled apps and a clean, customizable experience.">
     <title>TunaiOS — Make your desktop yours</title>
     <link rel="icon" href="assets/tunai-logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
@@ -21,8 +21,8 @@
       <nav class="navigation" id="primary-nav" aria-label="Main navigation">
         <a href="#top">Introduction</a>
         <a href="#overview">Overview</a>
-        <a href="#customize">The Experience</a>
-        <a href="#requirements">Download</a>
+        <a href="#apps">Preinstalled apps</a>
+        <a href="#requirements">System details</a>
         <div class="nav-social" aria-label="TunaiOS social links">
           <a href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg></a>
           <a href="https://github.com/Kubcix/TunaiOS" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg></a>
@@ -39,63 +39,54 @@
     <main>
       <section class="hero" id="overview">
         <div class="hero-content">
-          <div class="eyebrow"><span class="live-dot"></span> DEBIAN 14 · KDE PLASMA 6.7.4</div>
-          <h1>Your desktop.<br><span class="gradient-text">Your next move.</span></h1>
-          <p class="hero-copy">A fast, lightweight Linux desktop for work, play, and everything you want to customize. Built by Kubcix on a clean, open foundation.</p>
+          <div class="eyebrow"><span class="live-dot"></span> DEBIAN 14 · KDE PLASMA 6.8.4</div>
+          <h1>Meet your new<br><span class="gradient-text">TunaiOS desktop.</span></h1>
+          <p class="hero-copy">A welcoming KDE Plasma desktop, a useful set of apps ready from the start, and plenty of room to make it your own.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#requirements">Get TunaiOS <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-            <a class="button button-quiet" href="#customize">Explore the system <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+            <a class="button button-primary" href="#apps">Explore preinstalled apps <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+            <a class="button button-quiet" href="#requirements">System details <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
           </div>
           <div class="hero-facts">
             <span><span class="fact-dot"></span> No forced AI</span>
             <span><span class="fact-divider"></span></span>
             <span>No snapd</span>
             <span><span class="fact-divider"></span></span>
-            <span>Proton-ready</span>
+            <span>KDE Plasma 6.8.4</span>
           </div>
         </div>
-        <div class="control-stage" aria-label="TunaiOS desktop control center preview">
-          <div class="control-window">
-            <div class="control-header">
-              <img src="assets/tunai-logo.png" width="28" height="28" alt="">
-              <div><strong>Tunai Control</strong><span>System overview</span></div>
-              <span class="control-status"><i></i> All systems ready</span>
-            </div>
-            <div class="control-grid">
-              <article class="control-card control-main">
-                <span class="control-label">DESKTOP</span>
-                <div class="desktop-visual">
-                  <div class="desktop-wall"></div>
-                  <img src="assets/tunai-logo.png" width="74" height="52" alt="">
-                  <span>Plasma 6.7.4</span>
-                </div>
-                <div class="control-dock"><span><svg class="icon"><use href="assets/icons.svg#grid"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#folder"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#monitor"></use></svg></span><span><svg class="icon"><use href="assets/icons.svg#terminal"></use></svg></span></div>
-              </article>
-              <article class="control-card control-system">
-                <span class="control-label">SYSTEM LOAD</span>
-                <div class="meter-row"><span>CPU</span><b>12%</b><i><em style="width:12%"></em></i></div>
-                <div class="meter-row"><span>Memory</span><b>3.4 GB</b><i><em style="width:43%"></em></i></div>
-                <div class="meter-row"><span>Storage</span><b>18 GB</b><i><em style="width:36%"></em></i></div>
-              </article>
-              <article class="control-card control-gaming">
-                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#gamepad"></use></svg>
-                <div><strong>Gaming ready</strong><span>Proton · Bottles · Steam</span></div>
-              </article>
-              <article class="control-card control-store">
-                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"></use></svg>
-                <div><strong>TunStore</strong><span>.deb · Flatpak</span></div>
-              </article>
-            </div>
-          </div>
-          <div class="system-chip system-chip-left"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg><span><b>Privacy first</b><small>No forced telemetry</small></span></div>
-          <div class="system-chip system-chip-right"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg><span><b>Linux 7.4</b><small>Modern kernel</small></span></div>
+        <div class="login-preview" role="img" aria-label="Preview of the TunaiOS KDE Plasma login screen">
+          <div class="login-wallpaper"><span class="wallpaper-ribbon wallpaper-ribbon-one"></span><span class="wallpaper-ribbon wallpaper-ribbon-two"></span><span class="wallpaper-ribbon wallpaper-ribbon-three"></span></div>
+          <div class="login-wifi" aria-hidden="true">◉</div>
+          <div class="login-clock"><span>Welcome to</span><strong>TunaiOS</strong><small>KDE Plasma 6.8.4</small></div>
+          <div class="login-user"><span class="user-avatar" aria-hidden="true">K</span><strong>kubcix</strong><span class="login-password">Password <b>→</b></span><small>Plasma (Wayland)</small></div>
+          <div class="login-footer"><span><img src="assets/tunai-logo.png" width="17" height="17" alt=""> TunaiOS</span><span>⏻</span></div>
         </div>
         <a class="scroll-hint" href="#customize"><span></span> SCROLL TO EXPLORE</a>
         <span class="hero-index">01 <span>—</span> 03</span>
       </section>
 
+      <section class="apps-section" id="apps">
+        <div class="apps-inner">
+          <div class="section-kicker"><span>01</span> / READY WHEN YOU ARE</div>
+          <div class="apps-heading">
+            <h2>The essentials,<br><span class="muted-heading">already here.</span></h2>
+            <p>These everyday apps come preinstalled with TunaiOS. Find and install more software with KDE Discover.</p>
+          </div>
+          <div class="app-groups">
+            <article class="app-group"><h3>System &amp; tools</h3><ul><li>KDE Discover</li><li>Settings</li><li>Konsole</li><li>Resources</li><li>KDE Partition Manager</li><li>KWalletManager</li><li>Ark <span>archive manager</span></li><li>Menu Editor</li><li>Emoji Selector</li><li>Filelight</li><li>Btrfs Assistant</li><li>TunaiOS Hello</li></ul></article>
+            <article class="app-group"><h3>Web &amp; media</h3><ul><li>Firefox <span>web browser</span></li><li>Shotwell <span>photos</span></li><li>Clapper <span>video player</span></li><li>Spectacle <span>screenshots &amp; recording</span></li></ul></article>
+            <article class="app-group"><h3>Writing &amp; everyday</h3><ul><li>KWrite <span>text editor</span></li><li>GNOME Calculator</li></ul></article>
+            <article class="app-group"><h3>Phone connection</h3><ul><li>KDE Connect</li><li>KDE Connect SMS</li></ul></article>
+          </div>
+          <aside class="bottles-card">
+            <div><span class="feature-number">OPTIONAL · NOT PREINSTALLED</span><h3>Need to run a Windows app?</h3><p>Bottles can be installed separately. The available download is for amd64 only; ARM support is coming soon.</p></div>
+            <a class="button button-primary" href="https://pixeldrain.com/u/yvxuqVkL" target="_blank" rel="noopener noreferrer">Download Bottles (amd64) <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </aside>
+        </div>
+      </section>
+
       <section class="intro section-wrap" id="customize">
-        <div class="section-kicker"><span>01</span> / MADE FOR YOUR KIND OF DESKTOP</div>
+        <div class="section-kicker"><span>02</span> / MADE FOR YOUR KIND OF DESKTOP</div>
         <div class="intro-heading">
           <h2>Start simple.<br><span class="muted-heading">Make it yours.</span></h2>
           <p>For your first Linux steps, your next gaming session, or that wallpaper-and-widgets setup you can't stop tweaking.</p>
@@ -119,7 +110,7 @@
             <span class="feature-number">03 — MAKE IT YOURS</span>
             <div class="feature-icon icon-kernel"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sliders"></use></svg></div>
             <h3>Change the whole vibe.</h3>
-            <p>KDE Plasma gives you room to personalize your panels, wallpaper, themes, shortcuts, and more.</p>
+            <p>KDE Plasma 6.8.4 gives you room to personalize your panels, wallpaper, themes, shortcuts, and more.</p>
             <a class="card-link" href="help.html#desktop-basics">Make yourself at home <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
           </article>
         </div>
@@ -127,7 +118,7 @@
 
       <section class="community-section" id="community">
         <div class="community-inner">
-          <div class="section-kicker"><span>02</span> / COME SAY HI</div>
+          <div class="section-kicker"><span>03</span> / COME SAY HI</div>
           <div class="community-heading">
             <div>
               <h2>Good people.<br><span class="muted-heading">A little help goes a long way.</span></h2>
@@ -149,10 +140,14 @@
 
       <section class="spec-section" id="requirements">
         <div class="spec-inner">
-          <div class="section-kicker"><span>03</span> / BEFORE YOU BEGIN</div>
+          <div class="section-kicker"><span>04</span> / BEFORE YOU BEGIN</div>
           <div class="spec-heading">
             <h2>Room to run.<br><span class="muted-heading">Ready for more.</span></h2>
-            <p>Check how your hardware stacks up. TunaiOS runs on capable 64-bit x86_64 or ARM systems.</p>
+            <p>TunaiOS is based on Debian 14 and uses KDE Plasma 6.8.4. Check the typical installed footprint and hardware guidance below.</p>
+          </div>
+          <div class="footprint">
+            <div><span>MEMORY IN USE</span><strong>900–1530 MB</strong><small>Typical use; varies with workload</small></div>
+            <div><span>DISK SPACE USED</span><strong>≈16.5 GB</strong><small>Approximate installed system size</small></div>
           </div>
           <div class="spec-table-wrap">
             <div class="spec-table" role="table" aria-label="TunaiOS minimum and recommended system requirements">
@@ -164,7 +159,7 @@
               <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#memory"></use></svg> Memory</span><span role="cell">3 GB RAM</span><span role="cell">8 GB RAM</span></div>
               <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#storage"></use></svg> Storage</span><span role="cell">25 GB</span><span role="cell">50 GB</span></div>
               <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg> Firmware &amp; security</span><span role="cell">Legacy BIOS or UEFI</span><span role="cell">UEFI · Secure Boot · TPM 2.0</span></div>
-              <div class="spec-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"></use></svg> Processor architectures supported: x86_64 and ARM.</div>
+              <div class="spec-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"></use></svg> Processor architectures supported: x86_64 and ARM. Bottles is currently available for amd64 only.</div>
             </div>
           </div>
           <a class="spec-help-link" href="help.html#specifications">Need a hand understanding the specs? <span>Visit the Help Center <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></span></a>
