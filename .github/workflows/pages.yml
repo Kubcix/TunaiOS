@@ -2,9 +2,14 @@ name: Deploy website to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [gh-pages]
     paths:
-      - website/**
+      - .nojekyll
+      - assets/**
+      - help.html
+      - index.html
+      - script.js
+      - styles.css
   workflow_dispatch:
 
 permissions:
@@ -20,12 +25,14 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: gh-pages
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: website
+          path: .
 
   deploy:
     environment:
