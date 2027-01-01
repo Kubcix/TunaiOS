@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080d16">
+    <meta name="description" content="Meet TunaiOS, a KDE Plasma 6.8.4 desktop with a thoughtful set of preinstalled apps and a clean, customizable experience.">
+    <title>TunaiOS — Make your desktop yours</title>
+    <link rel="icon" href="assets/tunai-logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="TunaiOS home">
+        <img class="brand-wordmark" src="assets/tunai-wordmark.png" width="145" height="48" alt="TunaiOS">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+        <a href="#top">Introduction</a>
+        <a href="#overview">Overview</a>
+        <a href="#apps">Preinstalled apps</a>
+        <a href="#requirements">System details</a>
+        <div class="nav-social" aria-label="TunaiOS social links">
+          <a href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg></a>
+          <a href="https://github.com/Kubcix/TunaiOS" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg></a>
+          <a href="https://www.youtube.com/@tunaios" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#youtube"></use></svg></a>
+          <a href="https://x.com/KubaMaxe227" target="_blank" rel="noopener noreferrer" aria-label="X"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x"></use></svg></a>
+          <a href="https://ko-fi.com/tunaios" target="_blank" rel="noopener noreferrer" aria-label="Ko-fi"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg></a>
+          <a href="https://www.tiktok.com/@tunaios" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#tiktok"></use></svg></a>
+        </div>
+        <a href="help.html#faq">FAQ</a>
+        <a class="nav-cta nav-help" href="help.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book-open"></use></svg> Help Center</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="overview">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="live-dot"></span> DEBIAN 14 · KDE PLASMA 6.8.4</div>
+          <h1>Meet your new<br><span class="gradient-text">TunaiOS desktop.</span></h1>
+          <p class="hero-copy">A welcoming KDE Plasma desktop, a useful set of apps ready from the start, and plenty of room to make it your own.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://pixeldrain.com/u/yvxuqVkL" target="_blank" rel="noopener noreferrer">Download TunaiOS (amd64) <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button button-quiet" href="#requirements">System details <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+          </div>
+          <p class="architecture-note">ARM64 version coming soon.</p>
+          <div class="hero-facts">
+            <span><span class="fact-dot"></span> No forced AI</span>
+            <span><span class="fact-divider"></span></span>
+            <span>No snapd</span>
+            <span><span class="fact-divider"></span></span>
+            <span>KDE Plasma 6.8.4</span>
+          </div>
+        </div>
+        <div class="login-preview" role="img" aria-label="Preview of the TunaiOS KDE Plasma login screen">
+          <div class="login-wallpaper"><span class="wallpaper-ribbon wallpaper-ribbon-one"></span><span class="wallpaper-ribbon wallpaper-ribbon-two"></span><span class="wallpaper-ribbon wallpaper-ribbon-three"></span></div>
+          <div class="login-wifi" aria-hidden="true">◉</div>
+          <div class="login-clock"><span>Welcome to</span><strong>TunaiOS</strong><small>KDE Plasma 6.8.4</small></div>
+          <div class="login-user"><span class="user-avatar" aria-hidden="true">K</span><strong>kubcix</strong><span class="login-password">Password <b>→</b></span><small>Plasma (Wayland)</small></div>
+          <div class="login-footer"><span><img src="assets/tunai-logo.png" width="17" height="17" alt=""> TunaiOS</span><span>⏻</span></div>
+        </div>
+        <a class="scroll-hint" href="#customize"><span></span> SCROLL TO EXPLORE</a>
+        <span class="hero-index">01 <span>—</span> 03</span>
+      </section>
+
+      <aside class="release-notice" aria-labelledby="release-notice-title">
+        <div class="release-notice-mark" aria-hidden="true">i</div>
+        <div>
+          <span class="feature-number">EARLY RELEASE</span>
+          <h2 id="release-notice-title">A work in progress—with your help.</h2>
+          <p>TunaiOS is made by a one-person company, so some bugs are still being fixed. The lock screen date may appear in Russian, folders may not appear, and the TunaiOS installer icon may remain in the app menu after installation. Other issues may occur too; I'm working on fixes. Thanks for your patience and understanding.</p>
+        </div>
+      </aside>
+
+      <section class="apps-section" id="apps">
+        <div class="apps-inner">
+          <div class="section-kicker"><span>01</span> / READY WHEN YOU ARE</div>
+          <div class="apps-heading">
+            <h2>The essentials,<br><span class="muted-heading">already here.</span></h2>
+            <p>These everyday apps come preinstalled with TunaiOS. Find and install more software with KDE Discover.</p>
+          </div>
+          <div class="app-groups">
+            <article class="app-group"><h3>System &amp; tools</h3><ul><li>KDE Discover</li><li>Settings</li><li>Konsole</li><li>Resources</li><li>KDE Partition Manager</li><li>KWalletManager</li><li>Ark <span>archive manager</span></li><li>Menu Editor</li><li>Emoji Selector</li><li>Filelight</li><li>Btrfs Assistant</li><li>TunaiOS Hello</li></ul></article>
+            <article class="app-group"><h3>Web &amp; media</h3><ul><li>Firefox <span>web browser</span></li><li>Shotwell <span>photos</span></li><li>Clapper <span>video player</span></li><li>Spectacle <span>screenshots &amp; recording</span></li></ul></article>
+            <article class="app-group"><h3>Writing &amp; everyday</h3><ul><li>KWrite <span>text editor</span></li><li>GNOME Calculator</li></ul></article>
+            <article class="app-group"><h3>Phone connection</h3><ul><li>KDE Connect</li><li>KDE Connect SMS</li></ul></article>
+          </div>
+          <aside class="bottles-card">
+            <div><span class="feature-number">OPTIONAL · NOT PREINSTALLED</span><h3>Need to run a Windows app?</h3><p>Bottles is not included, but you can install it separately using KDE Discover.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="intro section-wrap" id="customize">
+        <div class="section-kicker"><span>02</span> / MADE FOR YOUR KIND OF DESKTOP</div>
+        <div class="intro-heading">
+          <h2>Start simple.<br><span class="muted-heading">Make it yours.</span></h2>
+          <p>For your first Linux steps, your next gaming session, or that wallpaper-and-widgets setup you can't stop tweaking.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01 — A FRIENDLY START</span>
+            <div class="feature-icon icon-debian"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#hand"></use></svg></div>
+            <h3>New to Linux? You're welcome.</h3>
+            <p>A familiar desktop and a lightweight Help Center make it easier to find your way around.</p>
+            <a class="card-link" href="help.html">Explore the guides <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02 — READY FOR PLAY</span>
+            <div class="feature-icon icon-plasma"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#gamepad"></use></svg></div>
+            <h3>More time for game night.</h3>
+            <p>A capable Linux foundation for players. Game compatibility depends on each game, hardware, and drivers.</p>
+            <a class="card-link" href="https://www.reddit.com/r/TunaiOS" target="_blank" rel="noopener noreferrer">Meet the community <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03 — MAKE IT YOURS</span>
+            <div class="feature-icon icon-kernel"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sliders"></use></svg></div>
+            <h3>Change the whole vibe.</h3>
+            <p>KDE Plasma 6.8.4 gives you room to personalize your panels, wallpaper, themes, shortcuts, and more.</p>
+            <a class="card-link" href="help.html#desktop-basics">Make yourself at home <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="community-section" id="community">
+        <div class="community-inner">
+          <div class="section-kicker"><span>03</span> / COME SAY HI</div>
+          <div class="community-heading">
+            <div>
+              <h2>Good people.<br><span class="muted-heading">A little help goes a long way.</span></h2>
+              <p>Questions, a cool setup, or a bug to report? Find the TunaiOS community wherever you feel at home.</p>
+            </div>
+            <a class="button button-primary discord-cta" href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg> Join Discord <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </div>
+          <div class="social-grid" aria-label="TunaiOS social links">
+            <a class="social-link social-discord" href="https://discord.gg/evmbA9Zvb" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg><span>Discord<small>Talk with the community</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://github.com/Kubcix/TunaiOS" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg><span>GitHub<small>Explore the project</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.youtube.com/@tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#youtube"></use></svg><span>YouTube<small>Watch TunaiOS</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.reddit.com/r/TunaiOS" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reddit"></use></svg><span>Reddit<small>Meet other users</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://x.com/KubaMaxe227" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x"></use></svg><span>X<small>Follow along</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link" href="https://www.tiktok.com/@tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#tiktok"></use></svg><span>TikTok<small>See more TunaiOS</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="social-link social-donate" href="https://ko-fi.com/tunaios" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg><span>Ko-fi<small>Support the project</small></span><svg class="icon social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="spec-section" id="requirements">
+        <div class="spec-inner">
+          <div class="section-kicker"><span>04</span> / BEFORE YOU BEGIN</div>
+          <div class="spec-heading">
+            <h2>Room to run.<br><span class="muted-heading">Ready for more.</span></h2>
+            <p>TunaiOS is based on Debian 14 and uses KDE Plasma 6.8.4. Check the typical installed footprint and hardware guidance below.</p>
+          </div>
+          <div class="footprint">
+            <div><span>MEMORY IN USE</span><strong>900–1530 MB</strong><small>Typical use; varies with workload</small></div>
+            <div><span>DISK SPACE USED</span><strong>≈16.5 GB</strong><small>Approximate installed system size</small></div>
+          </div>
+          <div class="spec-table-wrap">
+            <div class="spec-table" role="table" aria-label="TunaiOS minimum and recommended system requirements">
+              <div class="spec-row spec-header" role="row">
+                <span role="columnheader">SYSTEM SPECS</span><span class="minimum-label" role="columnheader">MINIMUM</span><span class="recommended-label" role="columnheader">RECOMMENDED</span>
+              </div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#cpu"></use></svg> Processor</span><span role="cell">2-core · 1.7 GHz · 64-bit</span><span role="cell">4-core · 2.2 GHz · 64-bit</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#gpu"></use></svg> Graphics</span><span role="cell">Vulkan 1.1</span><span role="cell">Vulkan 1.3</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#memory"></use></svg> Memory</span><span role="cell">3 GB RAM</span><span role="cell">8 GB RAM</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#storage"></use></svg> Storage</span><span role="cell">25 GB</span><span role="cell">50 GB</span></div>
+              <div class="spec-row" role="row"><span class="spec-name"><svg class="icon spec-icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg> Firmware &amp; security</span><span role="cell">Legacy BIOS or UEFI</span><span role="cell">UEFI · Secure Boot · TPM 2.0</span></div>
+              <div class="spec-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"></use></svg> Processor architectures supported: x86_64 and ARM. Bottles is currently available for amd64 only.</div>
+            </div>
+          </div>
+          <a class="spec-help-link" href="help.html#specifications">Need a hand understanding the specs? <span>Visit the Help Center <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></span></a>
+        </div>
+      </section>
+
+      <section class="closing">
+        <img class="closing-logo" src="assets/tunai-logo.png" width="50" height="34" alt="">
+        <div>
+          <span class="section-kicker">MADE BY KUBCIX</span>
+          <h2>A desktop with room to be <span class="gradient-text">you.</span></h2>
+          <p>Curious? Start exploring—or pop open the Help Center any time.</p>
+        </div>
+        <a class="button button-primary closing-link" href="help.html">Visit Help Center <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+        <div class="closing-orb"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top" aria-label="TunaiOS home"><img src="assets/tunai-wordmark.png" width="130" height="43" alt="TunaiOS"></a>
+      <span class="footer-caption">A desktop with room to be yours.</span>
+      <span class="footer-credit">Built on Linux. Made by <a href="https://github.com/Kubcix" target="_blank" rel="noopener noreferrer">Kubcix</a>.</span>
+      <a class="footer-top" href="#top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg></a>
+    </footer>
+  </body>
+</html>
