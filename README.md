@@ -30,3 +30,9 @@ coming soon.
 | Memory | 3 GB RAM | 8 GB RAM |
 | Storage | 25 GB | 50 GB |
 | Firmware and security | Legacy BIOS or UEFI | UEFI, Secure Boot, TPM 2.0 |
+
+## Download
+
+- **ISO (amd64):** [Download from Pixeldrain](https://pixeldrain.com/u/yvxuqVkL)
+- **SHA256:** `F1E754F13FAC05D11F5677B34DD5C607D4BCC05368AA48CE9423955F650423C8`
+
